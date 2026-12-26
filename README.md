@@ -10,7 +10,8 @@ I hold a PhD (2013) from the Earth System Science Department of University of Ca
 
 * [ORCID: 0000-0002-3109-8130](https://orcid.org/0000-0002-3109-8130)
 * [University of Florida profile](https://essie.ufl.edu/people/name/kathe-todd-brown/)
-* [GoogleScholar profile](https://scholar.google.com/citations?user=4qJdWTsAAAAJ)
+* [GoogleScholar: 4qJdWTsAAAAJ](https://scholar.google.com/citations?user=4qJdWTsAAAAJ)
+* [OpenAlex: A5059286326](https://openalex.org/authors/A5059286326)
 * Social media: [https://social.coop/@ktoddbrown](https://social.coop/@ktoddbrown)
 
 ## Publications
